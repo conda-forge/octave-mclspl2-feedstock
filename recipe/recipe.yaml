@@ -1,6 +1,6 @@
 context:
   name: mclspl2
-  version: "1.1.2"
+  version: "1.1.4"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/econcz/${{ name }}/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: f09611c5ec416f78dda113bd08f6a88597699d2406cd59b897947fe4dcb15c38
+  sha256: 4c36f5d53396c1af5a3da4cb43ebc314593a6a035f1c036ee7916d8889142c8c
   target_directory: ${{ name }}
 
 build:
